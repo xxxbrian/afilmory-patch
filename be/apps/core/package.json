@@ -35,7 +35,7 @@
     "better-auth": "1.4.2",
     "busboy": "1.6.0",
     "drizzle-orm": "^0.44.7",
-    "hono": "4.10.7",
+    "hono": "4.11.7",
     "linkedom": "0.18.12",
     "mime-types": "3.0.2",
     "pg": "^8.16.3",
